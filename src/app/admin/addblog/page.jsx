@@ -27,7 +27,7 @@ const page = () => {
   }
 
   useEffect(() => {
-    if (!imageUrl)
+    if (!imageUrl) 
       return
     let oldList = JSON.parse(localStorage.getItem('imgUrls') || '[]')
     let updatedList = [...oldList, imageUrl]

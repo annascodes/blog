@@ -11,7 +11,7 @@ const page = async () => {
     <div>
       <h1>Admin homepage</h1>
 
-      <BlogTable blogs= {processed} />
+      <BlogTable blogs={processed} />
 
     </div>
   )

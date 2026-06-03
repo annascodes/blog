@@ -1,3 +1,4 @@
+import ShowBlog from '@/components/ShowBlog'
 import { dbConnect } from '@/lib/dbConnection'
 import Blog from '@/lib/models/blog.model'
 import React from 'react'
@@ -16,7 +17,9 @@ const Page = async ({ params }) => {
                 {JSON.stringify(blog, null, 10)}
 
             // </pre> */}
-            <div className='relative w-full border h-80 overflow-hidden'>
+
+            <ShowBlog blog={processedBlog} />
+            {/* <div className='relative w-full border h-80 overflow-hidden'>
                 <img src={processedBlog.img} className='w-full h-full object-cover' alt="" />
 
                 <div className='absolute top-0 w-full h-82 flex flex-col justify-center items-center'>
@@ -37,7 +40,7 @@ const Page = async ({ params }) => {
                     </div>
                 )
                 )
-            }
+            } */}
 
         </div>
     )

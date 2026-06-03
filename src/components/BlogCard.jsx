@@ -12,9 +12,9 @@ const BlogCard = ({blog}) => {
                 </figure>
                 <div className="card-body">
                     <h2 className="card-title">
-                       <Link href={`blog/${blog._id}`}> {blog.title}  </Link>
-                        <div className="badge badge-secondary">{blog.author}</div>
+                       <Link href={`blog/${blog._id}`} className='truncate'> {blog.title}  </Link>
                     </h2>
+                    <div className="badge badge-secondary">{blog.author}</div>
                     <p className='truncate'> {blog?.body[0]?.content} </p>
                     <div className="card-actions justify-end">
                         <div className="badge badge-outline">{blog.lang}</div>

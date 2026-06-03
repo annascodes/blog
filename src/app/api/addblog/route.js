@@ -44,10 +44,11 @@ export async function PUT(req) {
 
             },
 
-        },{new:true})
+        }, { new: true })
         return NextResponse.json(updBlog)
     } catch (error) {
-        return NextResponse.json({ error: 'Err in adding blog' }, { status: 500 })
+        console.log('err in updateing: ', error)
+        return NextResponse.json({ error: 'Err in updateing blog' }, { status: 500 })
     }
 
 

@@ -1,3 +1,4 @@
+import BForm from '@/components/BForm'
 import BlogForm from '@/components/BlogForm'
 import { dbConnect } from '@/lib/dbConnection'
 import Blog from '@/lib/models/blog.model'
@@ -15,10 +16,11 @@ const Page = async ({ params }) => {
         <div>
             {/* <pre className='text-xs tracking-wider'>
                 {JSON.stringify(blog, null, 10)}
-               
-            </pre> */}
 
-             <BlogForm preBuilt={processedBlog} />
+            </pre> */}
+            <h1>Edit Blog</h1>
+            {/* <BlogForm preBuilt={processedBlog} /> */}
+            <BForm preBuilt={processedBlog} />
         </div>
     )
 }
